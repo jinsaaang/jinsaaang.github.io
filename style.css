@@ -143,44 +143,46 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:23px 0 31px;b
 
 .news-feed {
   display: grid;
-  gap: 14px;
+  gap: 8px;
 }
 .news-item {
-  border-inline-start: 3px solid var(--focus);
-  padding: 17px 22px 19px;
+  border-inline-start: 2px solid var(--focus);
+  padding: 9px 13px 10px;
   background: var(--soft);
 }
 .news-item-award {
   border-inline-start-color: #b48449;
   background: color-mix(in srgb, var(--surface), #dfb47c 11%);
 }
+.news-item-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
 .news-item time {
-  display: block;
   color: var(--secondary);
   font-size: 11px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   letter-spacing: .06em;
+  white-space: nowrap;
 }
 .news-item h3 {
-  margin-top: 4px;
   font-family: "Manrope", "Inter", Arial, sans-serif;
-  font-size: 17px;
+  font-size: 15px;
   font-weight: 700;
 }
 .news-item p {
-  margin-top: 5px;
-  max-width: 60ch;
+  margin-top: 2px;
   font-size: 13px;
-  line-height: 1.75;
+  line-height: 1.55;
 }
 .news-link {
-  display: inline-block;
-  margin-top: 9px;
-  font-size: 12px;
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
+  white-space: nowrap;
 }
 .honor-work a {
   text-decoration: underline;
@@ -188,8 +190,8 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:23px 0 31px;b
 }
 @media (max-width: 540px) {
   nav { flex-wrap: wrap; }
-  .news-item { padding: 14px 16px 16px; }
-  .news-item h3 { font-size: 16px; }
+  .news-item { padding-inline: 10px; }
+  .news-item h3 { font-size: 14px; }
 }
 
 /* Visitor counts follow the footer palette in both themes. */

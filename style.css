@@ -141,13 +141,56 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:23px 0 31px;b
 
 .authors sup{font-size:.75em;line-height:0;vertical-align:super}
 
-.news-list{list-style:none;display:grid;gap:12px;padding:0;margin:0}
-.news-list li{display:grid;grid-template-columns:79px minmax(0,1fr);gap:19px;align-items:baseline}
-.news-list time{color:var(--accent);font-size:12px;font-variant-numeric:tabular-nums;font-weight:600}
-.news-list strong{color:var(--text);font-weight:600}
-.news-list a{text-decoration:underline;text-underline-offset:3px}
-@media(max-width:1050px){.news-list li{grid-template-columns:68px minmax(0,1fr);gap:15px}}
-@media(max-width:540px){nav{flex-wrap:wrap}.news-list li{grid-template-columns:55px minmax(0,1fr);gap:10px}}
+.news-feed {
+  display: grid;
+  gap: 14px;
+}
+.news-item {
+  border-inline-start: 3px solid var(--focus);
+  padding: 17px 22px 19px;
+  background: var(--soft);
+}
+.news-item-award {
+  border-inline-start-color: #b48449;
+  background: color-mix(in srgb, var(--surface), #dfb47c 11%);
+}
+.news-item time {
+  display: block;
+  color: var(--secondary);
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .06em;
+}
+.news-item h3 {
+  margin-top: 4px;
+  font-family: "Manrope", "Inter", Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+.news-item p {
+  margin-top: 5px;
+  max-width: 60ch;
+  font-size: 13px;
+  line-height: 1.75;
+}
+.news-link {
+  display: inline-block;
+  margin-top: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.honor-work a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 540px) {
+  nav { flex-wrap: wrap; }
+  .news-item { padding: 14px 16px 16px; }
+  .news-item h3 { font-size: 16px; }
+}
 
 /* Visitor counts follow the footer palette in both themes. */
 .visitor-counter{display:flex;align-items:center;gap:10px;font-size:11px;color:var(--secondary);font-variant-numeric:tabular-nums}

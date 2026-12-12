@@ -143,11 +143,11 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:23px 0 31px;b
 
 .news-feed {
   display: grid;
-  gap: 8px;
+  gap: 10px;
 }
 .news-item {
   border-inline-start: 2px solid var(--focus);
-  padding: 9px 13px 10px;
+  padding: 11px 15px 12px;
   background: var(--soft);
 }
 .news-item-award {
@@ -174,7 +174,7 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:23px 0 31px;b
   font-weight: 700;
 }
 .news-item p {
-  margin-top: 2px;
+  margin-top: 4px;
   font-size: 13px;
   line-height: 1.55;
 }
@@ -190,7 +190,7 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:23px 0 31px;b
 }
 @media (max-width: 540px) {
   nav { flex-wrap: wrap; }
-  .news-item { padding-inline: 10px; }
+  .news-item { padding-inline: 12px; }
   .news-item h3 { font-size: 14px; }
 }
 
